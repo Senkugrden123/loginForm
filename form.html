@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+<div class="container" id="main-container">
+
+ 
+    <!-- Signup -->
+    <div id="signup-form">
+      <h2>Sign Up</h2>
+      <div id="signup-error" class="error"></div>
+      <input type="text" id="signup-name" placeholder="Name" autocomplete="name">
+      <input type="email" id="signup-email" placeholder="Email" autocomplete="email">
+      <input type="password" id="signup-password" placeholder="Password" autocomplete="new-password">
+      <button onclick="signUp()">Sign Up</button>
+      <div class="switch" onclick="showLogin()">Already have an account? Login</div>
+    </div>
+
+    <!-- Login -->
+    <div id="login-form" style="display: none;">
+      <h2>Login</h2>
+      <div id="login-error" class="error"></div>
+      <input type="email" id="login-email" placeholder="Email" >
+      <input type="password" id="login-password" placeholder="Password" >
+      <button onclick="login()">Login</button>
+      <div class="switch" onclick="showSignup()">New user? Sign Up</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Centered success message overlay -->
+<div id="success-overlay">
+  <div class="success-box" id="success-box">
+    <h1 id="success-title">Success!</h1>
+    <p id="success-message"></p>
+    <button onclick="hideSuccessAndShowLogout()" id="success-action-btn" style="display:none;">Continue</button>
+  </div>
+</div>
+<script src="form.js"></script>
+</body>
+</html>
